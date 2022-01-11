@@ -196,30 +196,6 @@ lets try this now in a browser
 
 https://vAmigaWeb.github.io/doc/wiki/player_example3.html
 
-### I can not upload files ... I can only edit my HTML page ...
-
-What if you are in the poor situation that you can write html but you can not upload any Amiga file to your webserver ? Well we thought on that case too.
-
-you can have a binary file descriptor
-```javascript
-vAmigaWeb_player.samesite_file={
-  bin: Uint8Array.from(something),
-  name:'samesite_traprunner.adf'
-}; 
-```
-or you can pass a base64 file descriptor
-```javascript
-vAmigaWeb_player.samesite_file={
-  base64: 'AQgLCB4AnjIwNjEAAACgAHipAI2RA...3z2Z3t2srQ71hMQg3M8g==',
-  name:'samesite_traprunner.adf'
-}; 
-```
-
-see the example for passing a binary program
-https://vAmigaWeb.github.io/doc/wiki/player_example4.html
-
-and here the example for passing a Amiga program encoded in a base64 string
-https://vAmigaWeb.github.io/doc/wiki/player_example5.html
 
 
 something still unclear or not working ? get in touch with us...
