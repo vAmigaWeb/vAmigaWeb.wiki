@@ -100,12 +100,12 @@ we do this by adding a `ontouchstart="... do some stuff..."` attribute to the im
     let config=
     {
       touch:touch,
-      openROMS:true,
+      AROS:true,
       navbar:false,
       wide:true,
       border:0.3,
       port2:true,
-      url:'http://vAmigaWeb.github.io/doc/media/wolfling14.prg'
+      url:'https://vAmigaWeb.github.io/doc/media/traprunner.adf'
     }; 
     vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
     return false;
@@ -117,7 +117,7 @@ _BTW: we just used the JSON notation for preconfig instead of the simple hashtag
 _the JSON notation is described in [[preconfig with JSON notation|json_preconfig]]_
 
 
-lets try the touchscreen sensitiv version now on a touchscreen browser 
+lets try the touchscreen sensitive version now on a touchscreen browser 
 
 https://vAmigaWeb.github.io/doc/wiki/player_example2.html
  
@@ -152,8 +152,8 @@ This technique (_I call it "iFrame ressource injection technology" IFRIT_) is su
 you just have to create a file descriptor
 ```javascript
 let my_file={
-  url:'https://my-Amiga-website.de/wolfling14.prg',
-  name:'samesite_wolfling.prg'
+  url:'https://my-Amiga-website.de/traprunner.adf',
+  name:'samesite_traprunner.adf'
 }; 
 ```
 
@@ -166,7 +166,7 @@ lets use the samesite loading for our example
 
 ```html
 <img 
-style="width:60vw" src="../images/wolfling.gif" 
+style="width:60vw" src="../images/traprunner.jpg" 
 ontouchstart="touched=true"
 onclick="
   let touch=(typeof touched!='undefined')?touched:false;
@@ -174,16 +174,15 @@ onclick="
   let config=
   {
     touch:touch,
-    openROMS:true,
+    AROS:true,
     navbar:false,
     wide:true,
-    border:0.3,
     port2:true
   };
   vAmigaWeb_player.samesite_file=
   {
-    url:'https://vAmigaWeb.github.io/doc/media/wolfling14.prg',
-    name:'samesite_wolfling.prg'
+    url:'https://vAmigaWeb.github.io/doc/media/traprunner.adf',
+    name:'samesite_traprunner.adf'
   };
   vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
   return false;
@@ -205,21 +204,21 @@ you can have a binary file descriptor
 ```javascript
 vAmigaWeb_player.samesite_file={
   bin: Uint8Array.from(something),
-  name:'samesite_wolfling.prg'
+  name:'samesite_traprunner.adf'
 }; 
 ```
 or you can pass a base64 file descriptor
 ```javascript
 vAmigaWeb_player.samesite_file={
   base64: 'AQgLCB4AnjIwNjEAAACgAHipAI2RA...3z2Z3t2srQ71hMQg3M8g==',
-  name:'samesite_wolfling.prg'
+  name:'samesite_traprunner.adf'
 }; 
 ```
 
 see the example for passing a binary program
 https://vAmigaWeb.github.io/doc/wiki/player_example4.html
 
-and here the example for passing a Amiga programm encoded in a base64 string
+and here the example for passing a Amiga program encoded in a base64 string
 https://vAmigaWeb.github.io/doc/wiki/player_example5.html
 
 
