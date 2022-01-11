@@ -60,8 +60,8 @@ we do this by adding a `onclick=" ... do some stuff ..."` attribute to the image
   onclick="
     vAmigaWeb_player.load(
        this, 
-       '#openROMS=true#navbar=hidden#wide=true#border=0.3#port2=true', 
-       'http://vAmigaWeb.github.io/doc/media/wolfling14.prg'
+       '#AROS=true#navbar=hidden#wide=true#port2=true', 
+       'http://vAmigaWeb.github.io/doc/media/traprunner.adf'
     );
     return false;
   " 
