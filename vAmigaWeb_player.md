@@ -125,11 +125,11 @@ https://vAmigaWeb.github.io/doc/wiki/player_example2.html
 ### It does not load my Amiga-program 😱! 
 ... then you probably have been stopped by the browser police 👮
 
-Modern browsers implement security policies, which prevent javascript out of the box to load resources from different adresses (they call it origins). 
+Modern browsers implement security policies, which prevent javascript out of the box to load resources from different addresses (they call it origins). 
  
-Fortunately the player can start any title in the csdb.dk, although they are resident on a different origin. This works because the guys at csdb explicitely granted us CORS (Cross Origin Resource Sharing). 
+Fortunately the player can start any title, although they are resident on a different origin when a special parameter is set in the http-response. This technique is called granting CORS (Cross Origin Resource Sharing) to a site which is requesting a resource. 
 
-But when you want to load the Amiga app from your own site its likely that it is not granted yet. That is because vAmigaWeb is likely loaded from a different origin than your webpage. 
+When you want to load the Amiga app from your own site its likely that it is not granted yet. That is because vAmigaWeb is likely loaded from a different origin than your webpage. 
 
 First it is easy to grant CORS if you can alter the http-response header when serving the Amiga program. 
 
