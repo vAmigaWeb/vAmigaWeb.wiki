@@ -11,6 +11,6 @@ https://vamigaweb.github.io/#{"AROS":true,"wide":true,"border":false,"warpto":10
 
 example of an autorun script
 
-https://vamigaweb.github.io/#{"AROS":true,"buttons":[{"run":true,"script":"action(`'helloworld'`)"}]}
+https://vamigaweb.github.io/#{"AROS":true,"buttons":[{"run":true,"script":"alert(`'helloworld'`)"}]}
 
 
