@@ -17,8 +17,8 @@ will connect port1 or port2 (currently only the keyboard)
 `navbar=hidden`
 which hides the top navbar shortly (2.5 seconds) after loading...
 
-`wide={true|false}` and `border={true|false}` or `border=0.3`
-which control cinematic wide screen and with border or borderless without saving these to the local preferences ...
+`wide={true|false}` and `display={narrow|standard|wider|overscan|adaptive}`
+which control cinematic wide screen and the used display area without saving these to the local preferences ...
 
 `touch=true` set before `port2=true` 
 then vc64web will select a touch joystick in port2, instead of the keyboard
