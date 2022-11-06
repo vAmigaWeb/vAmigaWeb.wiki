@@ -25,6 +25,7 @@ vAmigaWeb_player.samesite_file={
 also we preconfig 
 * to not show dialogs when no rom has been loaded yet
 * to hide the navbar menu
+* make vAmigaWeb not trying to load any kickstart from the local storage, but instead wait for kick injection
 
 with
 
