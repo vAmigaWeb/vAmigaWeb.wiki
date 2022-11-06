@@ -12,7 +12,7 @@ you can preload from `url` or you can preload the kickstart rom as `base64 encod
 
 lets go with url first
 
-### step1 define the player to preload these system roms files into the sockets of the vc64web
+### step1 define the player to preload these system roms files into the sockets of the vAmigaWeb
 
 you do this with 
 ```javascript
