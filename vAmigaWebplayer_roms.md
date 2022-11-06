@@ -54,8 +54,9 @@ here is the complete code
                 touch:touch,
                 AROS:false,
                 wait_for_kickstart_injection:true,
-                navbar:false,   //you can also enable this and disable the players toolbar (see styles section above)
+                navbar:false,
                 wide:true,
+                border:false,
                 port2:true,
             }; 
             vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
