@@ -203,4 +203,4 @@ something still unclear or not working ? get in touch with us...
 
 If you have mastered this chapter then you might be interested in the next chapter
 
-[[preloading the web player with your specific system roms|vAmigaWebplayer_roms]]
+[[preloading the web player with your specific kickstart roms|vAmigaWebplayer_roms]]
