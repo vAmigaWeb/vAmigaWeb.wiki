@@ -1,7 +1,7 @@
 attention this is under construction and not yet working with vAmigaWeb ...
 
 
-normally the vAmigaWeb emulator fetches its AROS kickstart rom replacement automatically. For a lot of amiga programs this replacement is not compatible. The rom-dialog UI is a way that lets the user choose his own roms. Regarding compatibility there could be situations where you want your embedded vAmigaWeb player to automatically preload with your own specific set of kickstart roms.
+normally the vAmigaWeb emulator fetches its AROS kickstart rom replacement automatically. For a lot of amiga programs this replacement is not compatible. Although the rom-dialog UI is a way that lets the user manually choose his own kickstart roms. Regarding compatibility there could be situations where you want your embedded vAmigaWeb player to automatically preload with your own specific set of kickstart roms.
 
 so this chapter explains how to preload the emulator with your own specific kickstart roms ... 
 
@@ -30,10 +30,11 @@ with
 
 ```javascript
 let config={
-  dialog_on_missing_roms:false,
-  dialog_on_disk:false,
-  navbar:false
-};
+    AROS:false,
+    wait_for_kickstart_injection:true,
+    navbar:false,   //you can also enable this and disable the players toolbar (see styles section above)
+    wide:true
+}; 
 ```
 
 
@@ -41,29 +42,26 @@ here is the complete code
 
 ```html
 <div>
-<img 
-style="width:60vw" src="my_demo.gif" 
-onclick="
-let config=
-{
-  dialog_on_missing_roms:false,
-  dialog_on_disk:false,
-  navbar:false
-};
+        <img style="width:100%" src="https://vc64web.github.io/doc/images/wolfling.gif" 
+            ontouchstart="touched=true"
+            onclick="
+            vAmigaWeb_player.samesite_file={
+                kickstart_rom_url:'./roms/kick2.rom',
+                url:'./test2.adf',name:'my_demo.adf'
+            };
+            let touch=(typeof touched!='undefined')?touched:false;touched=false;
+            let config={
+                touch:touch,
+                AROS:false,
+                wait_for_kickstart_injection:true,
+                navbar:false,   //you can also enable this and disable the players toolbar (see styles section above)
+                wide:true,
+                port2:true,
+            }; 
+            vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
+            return false;"		
+        />
 
-vc64web_player.samesite_file=
-{
-  floppy_rom_url:floppy_url,
-  basic_rom_url:basic_url,
-  kernal_rom_url:kernal_url,
-  charset_rom_url:charset_url,
-  url:file_url,name:'my_demo.d64'
-};
-
-vc64web_player.load(this,encodeURIComponent(JSON.stringify(config)));
-return false;
-"		
-/>
 </div>
 ```
 
@@ -78,16 +76,16 @@ like so
 
 ```html
 <script>
-  floppy_base64_encoded='l6q...g=='; //the bas64 string has been shortened
+  kickstart_base64_encoded='l6q...g=='; //the bas64 string has been shortened
   ...
 </script>
 ```
 
-and then you use them in the `samesite_file` of the vc64web_player before the load command
+and then you use them in the `samesite_file` of the vAmigaWeb_player before the load command
 
 ```javascript
-vc64web_player.samesite_file={
-  floppy_rom_base64:floppy_base64_encoded,
+vAmigaWeb_player.samesite_file={
+  kickstart_rom_base64:floppy_base64_encoded,
   ...
 };
 ```
@@ -97,5 +95,3 @@ maybe you like to see the next chapter ? We like to talk with the emulator ....
 
 [[send scripts into the emulator via the webplayer|vc64webplayer_advanced_scripting]]
 
-
-or you just missed here how to autoload/autorun any file from the disk ? then you may want to jump directly to [[how to preload original system roms and autostart a .d64 title|vc64webplayer_d64]] 
