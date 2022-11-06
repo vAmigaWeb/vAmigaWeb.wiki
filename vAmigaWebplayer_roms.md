@@ -1,7 +1,7 @@
 attention this is under construction and not yet working with vAmigaWeb ...
 
 
-normally the vAmigaWeb emulator fetches its AROS kickstart rom replacement automatically. For a lot of amiga programs this replacement is not compatible. The rom-dialog UI is a way that lets the user choose his own roms. Regarding compatibility there could be situations where you want to automatically preload with your own specific set of kickstart roms.
+normally the vAmigaWeb emulator fetches its AROS kickstart rom replacement automatically. For a lot of amiga programs this replacement is not compatible. The rom-dialog UI is a way that lets the user choose his own roms. Regarding compatibility there could be situations where you want your embedded vAmigaWeb player to automatically preload with your own specific set of kickstart roms.
 
 so this chapter explains how to preload the emulator with your own specific kickstart roms ... 
 
