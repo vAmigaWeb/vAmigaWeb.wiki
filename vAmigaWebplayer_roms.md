@@ -84,7 +84,7 @@ and then you use them in the `samesite_file` of the vAmigaWeb_player before the 
 
 ```javascript
 vAmigaWeb_player.samesite_file={
-  kickstart_rom_base64:floppy_base64_encoded,
+  kickstart_rom_base64:kickstart_base64_encoded,
   ...
 };
 ```
