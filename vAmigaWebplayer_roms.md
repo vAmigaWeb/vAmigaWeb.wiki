@@ -32,8 +32,8 @@ with
 let config={
     AROS:false,
     wait_for_kickstart_injection:true,
-    navbar:false,   //you can also enable this and disable the players toolbar (see styles section above)
-    wide:true
+    navbar:false,
+    wide:true, border:false
 }; 
 ```
 
