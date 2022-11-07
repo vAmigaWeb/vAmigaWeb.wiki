@@ -4,10 +4,24 @@ so this chapter explains how to preload the emulator with your own specific kick
 
 In case you have not yet read the chapter [[using the web player for embedding and controlling vAmigaWeb inside another webpage|vAmigaWeb_player]]. You should read that one first before continue reading here.
  
+### preloading a kickstart from a same site origin or cross site origin with enabled CORS response headers is easy ... 
+you just specfiy your disk media in the url param and kickstart in the kickstart_rom_url param like so 
+```javascript
+let config={
+  url:'./test2.adf', 
+  kickstart_rom_url:'./roms/kick2.rom' 
+}; 
+vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
+```
+
+### lets get the job done cross site without CORS
+
+in case we are cross site and can not set CORS headers we do it in the chapter before with "iFrame ressource injection technology" IFRIT
+
 
 you can preload from `url` or you can preload the kickstart rom as `base64 encoded strings`
 
-lets go with url first
+lets go with url param first
 
 ### step1 define the player to preload these system roms files into the sockets of the vAmigaWeb
 
@@ -36,7 +50,7 @@ let config={
 ```
 
 
-here is the complete code
+here is the complete code for loading cross site without CORS
 
 ```html
 <div>
