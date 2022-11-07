@@ -16,7 +16,7 @@ vAmigaWeb_player.load(this,encodeURIComponent(JSON.stringify(config)));
 
 ### lets get the job done cross site without CORS
 
-in case we are cross site and can not set CORS headers we do it in the chapter before with "iFrame ressource injection technology" IFRIT
+in case we are cross site and can not set CORS headers we do it like in the chapter before with "iFrame ressource injection technology" IFRIT
 
 
 you can preload from `url` or you can preload the kickstart rom as `base64 encoded strings`
