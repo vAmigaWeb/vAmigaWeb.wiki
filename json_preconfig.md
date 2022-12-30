@@ -9,8 +9,6 @@ example of auto starting
 
 https://vamigaweb.github.io/#{"AROS":true,"wide":true,"border":false,"warpto":1000,"url":"https://vamigaweb.github.io/doc/media/traprunner.adf"}
 
-example of an autorun script
+example of an `startup_script`
 
-https://vamigaweb.github.io/#{"AROS":true,"buttons":[{"run":true,"script":"alert(`'helloworld'`)"}]}
-
-
+https://vamigaweb.github.io/#{"AROS":true,"startup_script":"alert(`'helloworld'`)"}
