@@ -1,1 +1,74 @@
-About the serial port
+vAmigaWeb features a virtual serial data RS232 cable that can be used to establish a communication link via the Amigas serial port.
+
+# using direct API 
+
+use this API when you write vAmigaWeb action buttons 
+
+###  receive data
+
+```javascript
+let my_own_receive_buffer="";
+set_serial_port_out_handler((raw_data) => {
+ //transform the raw data to a string
+ let char = String.fromCharCode( raw_data & 0xff );
+ //do what you want with that character
+ my_own_receive_buffer += char;
+});
+```
+
+
+### send data
+
+```javascript
+wasm_write_string_to_ser(some_text);
+   
+wasm_write_byte_to_ser(one_byte);
+     
+wasm_write_bytes_to_ser(uint8_byte_array);
+```
+
+
+# using message queue for the vAmigaWeb_player 
+
+### receive data
+
+```javascript
+//the following lines of code demonstrate how to receive serial data from the Amiga
+let out_buffer="";
+window.addEventListener('message', event => {
+    if(event.data.msg == 'serial_port_out')
+    {
+        let byte_from_amiga=event.data.value;
+        out_buffer+=String.fromCharCode( byte_from_amiga & 0xff );
+
+        if(out_buffer.length>80)
+        {
+            console.log(out_buffer);
+            out_buffer="";
+        }
+    }
+});
+```
+
+### send data 
+
+```javascript
+    //get the vAmigaWeb iFrame window
+    let vAmigaWeb_window=document.getElementById("vAmigaWeb").contentWindow;
+
+    //data that should be written into the serial port
+    let text_data="sending text";
+
+    //send the data to the serial port of vAmigaWeb
+    vAmigaWeb_window.postMessage({cmd:"ser:", text: text_data}, "*");
+
+    //single bytes
+    let byte_buffer=(new TextEncoder()).encode(" sending single bytes");
+    for(let b of byte_buffer)
+        vAmigaWeb_window.postMessage({cmd:"ser:", byte: b}, "*");
+
+    //bytebuffer
+    let complete_buffer=(new TextEncoder()).encode(" sending a byte array");
+    vAmigaWeb_window.postMessage({cmd:"ser:", bytes: complete_buffer}, "*");
+
+```
