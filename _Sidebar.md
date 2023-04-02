@@ -9,5 +9,5 @@ _lightweight integration into your own webpage (with only a few lines of code)_
 ### communicating with the serial port
 [[using Amigas serial port|serial_port]]
 
-[[feature summary of vAmigaWeb|feature-summary]]
+
 
