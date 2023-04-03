@@ -2,7 +2,7 @@ vAmigaWeb features a virtual serial data RS232 cable that can be used to establi
 
 # using direct API 
 
-use this API when you write vAmigaWeb action buttons 
+use this API when the code which you are going to write lives in the same window as vAmigaWeb … for example if you write javascript snippets within vAmigaWeb action buttons. 
 
 ###  receive data
 
@@ -28,7 +28,10 @@ wasm_write_bytes_to_ser(uint8_byte_array);
 ```
 
 
-# using message queue for the vAmigaWeb_player 
+# using a message queue 
+
+You will need this indirect API when your code lives in another window e.g. when your code lives in your own web page which is embedding the vAmigaWeb_player component.
+
 
 ### receive data
 
