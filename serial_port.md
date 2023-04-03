@@ -20,11 +20,11 @@ set_serial_port_out_handler((raw_data) => {
 ### send data
 
 ```javascript
-wasm_write_string_to_ser(some_text);
+wasm_write_string_to_ser(“hello can you hear me ?”);
    
-wasm_write_byte_to_ser(one_byte);
-     
-wasm_write_bytes_to_ser(uint8_byte_array);
+wasm_write_byte_to_ser(0x03); //CTRL-C
+
+wasm_write_bytes_to_ser(uint8_byte_array_buffer);
 ```
 
 
