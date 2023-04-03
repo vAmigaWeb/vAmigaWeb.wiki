@@ -75,3 +75,14 @@ window.addEventListener('message', event => {
     vAmigaWeb_window.postMessage({cmd:"ser:", bytes: complete_buffer}, "*");
 
 ```
+
+
+# More readings 
+
+the issue which requested this feature gives some insights on how to use it
+
+- https://github.com/vAmigaWeb/vAmigaWeb/issues/154 
+
+some info about the original vAmiga nullmodem cable feature
+
+- https://dirkwhoffmann.github.io/vAmiga/docs/HowTo/NullModemCable.html 
