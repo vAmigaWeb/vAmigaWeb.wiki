@@ -30,7 +30,7 @@ wasm_write_bytes_to_ser(uint8_byte_array);
 
 # using a message queue 
 
-You will need this indirect API when your code lives in another window e.g. when your code lives in your own web page which is embedding the [[vAmigaWeb player|vAmigaWeb_player]] component.
+You will need this indirect API when your code lives in another window e.g. your code lives in your own web page which is embedding the [[vAmigaWeb player|vAmigaWeb_player]] component.
 
 
 ### receive data
