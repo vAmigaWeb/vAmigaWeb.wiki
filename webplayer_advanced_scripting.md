@@ -30,7 +30,9 @@ Or joystick rapid pulsing fire action
 
 ```javascript
 
-vAmigaWeb_player.exec(()=>action('loop5{j2fire1=>120ms=>j2fire0=>90ms}'))
+vAmigaWeb_player.exec(
+   ()=>action('loop5{j2fire1=>120ms=>j2fire0=>90ms}')
+);
 
 ```
 
