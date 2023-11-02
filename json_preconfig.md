@@ -12,3 +12,9 @@ https://vamigaweb.github.io/#{"AROS":true,"wide":true,"border":false,"warpto":10
 example of an `startup_script`
 
 https://vamigaweb.github.io/#{"AROS":true,"startup_script":"alert(`'helloworld'`)"}
+
+
+example of starting it with gpu rendering enabled:
+
+https://vamigaweb.github.io/#{"gpu":true}
+
