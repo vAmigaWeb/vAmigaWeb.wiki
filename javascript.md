@@ -1,6 +1,6 @@
 # scripting of complex controls in vAmigaWeb
 
-in the previous chapter [[scripting support for simple tasks|action_sequence_script]] you learned how to trigger a sequence of keypress or joystick controller actions. With that you could do your own auto fire button or key on the keyboard. 
+in the previous chapter [[scripting support for simple tasks|action-sequence_script]] you learned how to trigger a sequence of keypress or joystick controller actions. With that you could do your own auto fire button or key on the keyboard. 
 
 In this chapter we want to bring that on a higher level. We want to automatically react on the movemnts of sprites for example. For this we clearly need another language ... we will use javascript.
 
