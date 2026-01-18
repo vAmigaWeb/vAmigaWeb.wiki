@@ -1,6 +1,3 @@
-
-[[scripting support for simple tasks|action-sequence_script]]
-
 # Scripting Complex Controls in vAmigaWeb
 
 In the previous chapter,  
