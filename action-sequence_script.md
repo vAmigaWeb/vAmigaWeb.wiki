@@ -198,5 +198,3 @@ With Action Sequence Script, you can:
 
 This should give you everything you need to start building powerful yet simple scripts in **vAmigaWeb**.
 
-```
-```
