@@ -3,7 +3,7 @@
 
 vAmigaWeb supports scripting in **two different languages**:
 
-- **[[Javascript|javascript]]** – for complex or advanced scenarios  
+- **[[write Actions in Javascript|javascript]]** – for complex or advanced scenarios  
 - **Action Sequence Script** – a lightweight script language designed for basic and common use cases
 
 If you prefer to skip the simpler script language and work directly with JavaScript, you can still **embed Action Sequence Script inside JavaScript** at any time.
