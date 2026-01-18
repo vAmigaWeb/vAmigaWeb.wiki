@@ -30,7 +30,7 @@ This document focuses on the **Action Sequence Script**, the simpler and more co
 
 ### 1. Single Keyboard Key Action
 
-Simulates a single key press.
+Simulates a single key press and the release event (around 100 milliseconds after the press).
 
 Example:
 Press `B` to drop a bomb in a game:
