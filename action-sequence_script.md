@@ -1,4 +1,3 @@
-````markdown
 # vAmigaWeb Scripting Guide  
 ## Action Sequence Script
 
