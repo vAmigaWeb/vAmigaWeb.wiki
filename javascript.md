@@ -1,7 +1,6 @@
 # Scripting Complex Controls in vAmigaWeb
 
-In the previous chapter,  [Scripting Support for Simple Tasks](action-sequence_script),  
-you learned how to trigger sequences of keyboard presses and joystick actions using **Action Sequence Script**. With that approach, you could build features like an auto-fire button or bind complex actions to a single key.
+In the previous chapter,  [Scripting Support for Simple Tasks](action-sequence_script),  you learned how to trigger sequences of keyboard presses and joystick actions using **Action Sequence Script**. With that approach, you could build features like an auto-fire button or bind complex actions to a single key.
 
 In this chapter, we take things to the **next level**.
 
