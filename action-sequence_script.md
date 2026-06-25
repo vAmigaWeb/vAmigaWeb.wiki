@@ -197,3 +197,5 @@ With Action Sequence Script, you can:
 
 This should give you everything you need to start building powerful yet simple scripts in **vAmigaWeb**.
 
+
+if action sequence script is too limited and you need something more sophisticated then read **[[write Actions in Javascript|javascript]]**
